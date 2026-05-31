@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+catboost
+pytorch-tabnet
+optuna
+joblib
+scipy
+matplotlib
+seaborn
+koreanize-matplotlib
